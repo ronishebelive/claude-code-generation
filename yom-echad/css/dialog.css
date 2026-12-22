@@ -4,15 +4,15 @@
   max-height: min(88dvh, 840px);
   overscroll-behavior: contain;
   padding: 0;
-  border: 1px solid #ebdfdf;
+  border: 1px solid #e6e2db;
   border-radius: 23px;
-  background: #fffaf7;
-  color: #2d1829;
-  box-shadow: 0 24px 90px #2d18293d;
+  background: #fdfbf6;
+  color: #2f1b13;
+  box-shadow: 0 24px 90px #2f1b133d;
 }
 
 #app-dialog::backdrop {
-  background: #27172582;
+  background: #2b171182;
   backdrop-filter: blur(3px);
 }
 
@@ -45,22 +45,22 @@
   width: 40px;
   height: 40px;
   padding: 0;
-  color: #402435;
-  border: 1px solid #eadbdd;
+  color: #3e2921;
+  border: 1px solid #e4dfd6;
   border-radius: 50%;
-  background: #fffaf7ee;
+  background: #fdfbf6ee;
   cursor: pointer;
 }
 
 .dream-dialog__close:hover {
-  background: #f8e8ec;
+  background: #f2ece2;
 }
 
 .dream-dialog__cover {
   position: relative;
   overflow: hidden;
   height: clamp(145px, 24vh, 230px);
-  background: #eadcd9;
+  background: #e4dfd6;
 }
 
 .dream-dialog__cover img {
@@ -80,10 +80,10 @@
   gap: 6px;
   min-height: 36px;
   padding: 6px 11px;
-  color: #432337;
+  color: #3f2922;
   border: 1px solid #ffffffa0;
   border-radius: 999px;
-  background: #fffaf7ee;
+  background: #fdfbf6ee;
   font-size: .83rem;
   font-weight: 650;
   cursor: pointer;
@@ -104,7 +104,7 @@
 }
 
 .dream-dialog__cover-upload:focus-within {
-  outline: 2px solid #982653;
+  outline: 2px solid #7f2d1f;
   outline-offset: 3px;
 }
 
@@ -118,7 +118,7 @@
   gap: 7px;
   width: fit-content;
   margin-block-end: 6px;
-  color: #8e2850;
+  color: #7c2618;
   font-size: .84rem;
   font-weight: 700;
 }
@@ -126,7 +126,7 @@
 .dream-dialog__title {
   margin: 0;
   padding-inline-end: 20px;
-  color: #2d1829;
+  color: #2f1b13;
   font-size: clamp(1.5rem, 5vw, 2.18rem);
   font-weight: 800;
   line-height: 1.18;
@@ -135,7 +135,7 @@
 
 .dream-dialog__caption {
   margin: 8px 0 0;
-  color: #745a68;
+  color: #6d6057;
   overflow-wrap: anywhere;
 }
 
@@ -149,7 +149,7 @@
   display: grid;
   gap: 5px;
   min-width: 0;
-  color: #46263a;
+  color: #422c25;
   font-size: .94rem;
   font-weight: 690;
 }
@@ -162,14 +162,14 @@
   min-width: 0;
   min-height: 44px;
   padding: 9px 11px;
-  border: 1px solid #e7d8dc;
+  border: 1px solid #e1dcd3;
   border-radius: 10px;
-  color: #2d1829;
+  color: #2f1b13;
   background-color: #fffdfb;
   font: inherit;
   font-size: 1rem;
   font-weight: 400;
-  accent-color: #982653;
+  accent-color: #7f2d1f;
 }
 
 .dream-dialog__field textarea {
@@ -179,13 +179,13 @@
 .dream-dialog__field input:focus,
 .dream-dialog__field textarea:focus,
 .dream-dialog__field select:focus {
-  outline: 2px solid #bb7293;
+  outline: 2px solid #c6725e;
   outline-offset: 1px;
 }
 
 .dream-dialog__field input::placeholder,
 .dream-dialog__field textarea::placeholder {
-  color: #876f7c;
+  color: #82746b;
 }
 
 .dream-dialog__scope {
@@ -198,7 +198,7 @@
 .dream-dialog__scope legend {
   margin-block-end: 5px;
   padding: 0;
-  color: #46263a;
+  color: #422c25;
   font-size: .94rem;
   font-weight: 690;
 }
@@ -214,7 +214,7 @@
   gap: 6px;
   min-height: 38px;
   padding-inline: 10px;
-  border: 1px solid #e7d8dc;
+  border: 1px solid #e1dcd3;
   border-radius: 999px;
   background: #fffdfb;
   font-size: .87rem;
@@ -222,14 +222,14 @@
 }
 
 .dream-dialog__scope-options label:has(:checked) {
-  border-color: #e5b8cc;
-  background: #f8e8ed;
-  color: #8c244b;
+  border-color: #edb9ab;
+  background: #f2ece2;
+  color: #7a2315;
 }
 
 .dream-dialog__scope-options input {
   margin: 0;
-  accent-color: #982653;
+  accent-color: #7f2d1f;
 }
 
 .dream-dialog__ideas {
@@ -247,7 +247,7 @@
   min-height: 36px;
   padding: 5px 0;
   border: 0;
-  color: #8b244c;
+  color: #792315;
   background: transparent;
   font: inherit;
   font-size: .89rem;
@@ -256,7 +256,7 @@
 }
 
 .dream-dialog__quiet--muted {
-  color: #745a68;
+  color: #6d6057;
 }
 
 .dream-dialog__idea-toggle:hover,
@@ -268,9 +268,9 @@
 .dream-dialog__idea-panel {
   margin-block-start: 5px;
   padding: 10px;
-  border: 1px solid #ecd8e1;
+  border: 1px solid #e5ddd0;
   border-radius: 11px;
-  background: #fbeef2;
+  background: #f6f1e9;
 }
 
 .dream-dialog__idea-panel[hidden] {
@@ -279,7 +279,7 @@
 
 .dream-dialog__idea-panel p {
   margin: 0 0 7px;
-  color: #765263;
+  color: #695b53;
   font-size: .79rem;
   font-weight: 650;
 }
@@ -292,10 +292,10 @@
 .dream-dialog__idea-options button {
   min-height: 38px;
   padding: 7px 9px;
-  border: 1px solid #eedce5;
+  border: 1px solid #e8e1d4;
   border-radius: 7px;
-  color: #4a283d;
-  background: #fffaf8;
+  color: #452f27;
+  background: #fdfbf7;
   font: inherit;
   font-size: .85rem;
   text-align: start;
@@ -303,7 +303,7 @@
 }
 
 .dream-dialog__idea-options button:hover {
-  border-color: #c07b9d;
+  border-color: #cc7b67;
 }
 
 .dream-dialog__idea-panel [data-action="more-ideas"] {
@@ -316,7 +316,7 @@
 
 .dream-dialog__steps {
   margin-block-start: 13px;
-  border: 1px solid #efdee3;
+  border: 1px solid #e9e2d8;
   border-radius: 14px;
   background: #fffdfb;
 }
@@ -327,7 +327,7 @@
   gap: 6px;
   min-height: 44px;
   padding: 8px 14px;
-  color: #8e2850;
+  color: #7c2618;
   font-size: .9rem;
   font-weight: 720;
   list-style: none;
@@ -339,7 +339,7 @@
 }
 
 .dream-dialog__steps summary > span:not(.dream-dialog__chevron) {
-  color: #745a68;
+  color: #6d6057;
   font-weight: 600;
 }
 
@@ -367,7 +367,7 @@
   grid-template-columns: auto minmax(0, 1fr) auto;
   align-items: start;
   gap: 9px;
-  color: #392235;
+  color: #3a251e;
   line-height: 1.45;
   counter-increment: step;
 }
@@ -379,8 +379,8 @@
   width: 22px;
   height: 22px;
   border-radius: 50%;
-  background: #f3dfe7;
-  color: #8e2850;
+  background: #ece4d7;
+  color: #7c2618;
   font-size: .75rem;
   font-weight: 760;
 }
@@ -391,7 +391,7 @@
 
 .dream-dialog__steps-list small {
   padding-block-start: 2px;
-  color: #745a68;
+  color: #6d6057;
   font-size: .78rem;
   white-space: nowrap;
 }
@@ -419,7 +419,7 @@
   grid-template-columns: 1fr;
   gap: 5px;
   margin-block-start: 16px;
-  color: #745a68;
+  color: #6d6057;
   font-size: .87rem;
 }
 
@@ -432,11 +432,11 @@
 }
 
 .dream-dialog__facts svg {
-  color: #982653;
+  color: #7f2d1f;
 }
 
 .dream-dialog__facts strong {
-  color: #48283c;
+  color: #442e27;
   font-weight: 700;
 }
 
@@ -445,9 +445,9 @@
 .dream-dialog__story {
   margin-block-start: 15px;
   padding: 12px 14px;
-  border: 1px solid #efdee3;
+  border: 1px solid #e9e2d8;
   border-radius: 14px;
-  background: #fcf0f3;
+  background: #f7f3ec;
 }
 
 .dream-dialog__next-label,
@@ -458,7 +458,7 @@
   align-items: center;
   gap: 5px;
   margin: 0;
-  color: #8e2850;
+  color: #7c2618;
   font-size: .9rem;
   font-weight: 720;
 }
@@ -466,7 +466,7 @@
 .dream-dialog__next p,
 .dream-dialog__story p {
   margin: 8px 0 12px;
-  color: #392235;
+  color: #3a251e;
   line-height: 1.55;
   white-space: pre-wrap;
   overflow-wrap: anywhere;
@@ -474,7 +474,7 @@
 
 .dream-dialog__next .dream-dialog__idea-panel p {
   margin: 0 0 7px;
-  color: #765263;
+  color: #695b53;
 }
 
 .dream-dialog__next .dream-dialog__form {
@@ -484,17 +484,17 @@
 .dream-dialog__scope-tag {
   padding: 1px 7px;
   border-radius: 999px;
-  background: #efd6e1;
+  background: #e7ddcc;
   font-size: .73rem;
 }
 
 .dream-dialog__overdue {
-  border-color: #eddfca;
-  background: #faf0e2;
+  border-color: #eae0cf;
+  background: #f8f1e5;
 }
 
 .dream-dialog__overdue h3 {
-  color: #785026;
+  color: #713b31;
 }
 
 .dream-dialog__overdue .dream-dialog__actions {
@@ -523,10 +523,10 @@
   align-items: center;
   gap: 9px;
   padding: 10px 11px;
-  border: 1px dashed #d7b4c3;
+  border: 1px dashed #ddb5aa;
   border-radius: 10px;
-  color: #6c3e55;
-  background: #fbf1f2;
+  color: #64342a;
+  background: #f7f3ee;
   font-size: .91rem;
   font-weight: 650;
   cursor: pointer;
@@ -535,17 +535,17 @@
 .dream-dialog__memory-upload small {
   display: block;
   margin-block-start: 2px;
-  color: #745a68;
+  color: #6d6057;
   font-size: .8rem;
   font-weight: 400;
 }
 
 .dream-dialog__memory-upload:hover {
-  background: #f7e9ed;
+  background: #f2ece4;
 }
 
 .dream-dialog__memory-upload:focus-within {
-  outline: 2px solid #982653;
+  outline: 2px solid #7f2d1f;
   outline-offset: 3px;
 }
 
@@ -565,7 +565,7 @@
 
 .dream-dialog__hint {
   margin: 0;
-  color: #745a68;
+  color: #6d6057;
   font-size: .87rem;
 }
 
@@ -588,7 +588,7 @@
   gap: 6px;
   padding-inline-start: 38px;
   counter-increment: invite;
-  color: #745a68;
+  color: #6d6057;
   font-size: .9rem;
   line-height: 1.55;
 }
@@ -603,14 +603,14 @@
   width: 27px;
   height: 27px;
   border-radius: 50%;
-  background: #f6e8ec;
-  color: #982653;
+  background: #f1ebe3;
+  color: #7f2d1f;
   font-weight: 750;
   font-size: .86rem;
 }
 
 .invite-steps strong {
-  color: #48283c;
+  color: #442e27;
   font-size: .98rem;
 }
 
@@ -625,10 +625,10 @@
   min-width: 0;
   min-height: 42px;
   padding: 8px 11px;
-  border: 1px solid #e6d3dc;
+  border: 1px solid #e0d8cb;
   border-radius: 12px;
-  background: #fffaf8;
-  color: #48283c;
+  background: #fdfbf7;
+  color: #442e27;
   font-size: .84rem;
   text-align: left;
 }
@@ -648,7 +648,7 @@
 }
 
 .invite-code strong {
-  color: #48283c;
+  color: #442e27;
   letter-spacing: .08em;
   font-size: 1rem;
 }
@@ -659,14 +659,14 @@
 
 .board-members h3 {
   margin: 0 0 6px;
-  color: #48283c;
+  color: #442e27;
   font-size: .95rem;
 }
 
 .board-members ul {
   margin: 0;
   padding-inline-start: 20px;
-  color: #745a68;
+  color: #6d6057;
   font-size: .9rem;
   line-height: 1.7;
 }

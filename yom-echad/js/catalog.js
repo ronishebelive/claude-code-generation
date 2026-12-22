@@ -504,12 +504,12 @@ const starter = [
 ];
 
 const feed = [
-  { sourceId: 'new-zealand', name: 'נועם', initial: 'נ', color: '#dbe8df', caption: 'כבר שנים אני שומר תמונות משם. הפעם פתחתי מפה ובחרתי את הטרק הראשון שלי.' },
-  { sourceId: 'book', name: 'יעל', initial: 'י', color: '#f6e1d8', caption: 'הסיפור מתבשל אצלי מאז התיכון. אתמול כתבתי סוף־סוף את המשפט הראשון.' },
-  { sourceId: 'family-camp', name: 'שירי', initial: 'ש', color: '#eae2f4', caption: 'אני רוצה לקחת את כל המשפחה ללילה אחד של כוכבים וסיפורים באוהל.' },
-  { sourceId: 'tuscany', name: 'יונתן', initial: 'י', color: '#f6e8ca', caption: 'ללמוד להכין פסטה כמו שסבתא הכינה, ליד השיש, עם קצת קמח על הבגדים.' },
-  { sourceId: 'guitar', name: 'מאיה', initial: 'מ', color: '#dbe7f0', caption: 'בחרתי את השיר הראשון שלי. אני כבר יכולה לנגן שני אקורדים ממנו.' },
-  { sourceId: 'sail', name: 'אורי', initial: 'א', color: '#dce8e5', caption: 'בכל פעם שאני עובר ליד המרינה אני מבטיח לעצמי לצאת יום אחד למפרץ.' },
+  { sourceId: 'new-zealand', name: 'נועם', initial: 'נ', color: '#dfe2dc', caption: 'כבר שנים אני שומר תמונות משם. הפעם פתחתי מפה ובחרתי את הטרק הראשון שלי.' },
+  { sourceId: 'book', name: 'יעל', initial: 'י', color: '#f3ddd5', caption: 'הסיפור מתבשל אצלי מאז התיכון. אתמול כתבתי סוף־סוף את המשפט הראשון.' },
+  { sourceId: 'family-camp', name: 'שירי', initial: 'ש', color: '#e9e1d4', caption: 'אני רוצה לקחת את כל המשפחה ללילה אחד של כוכבים וסיפורים באוהל.' },
+  { sourceId: 'tuscany', name: 'יונתן', initial: 'י', color: '#efe6d7', caption: 'ללמוד להכין פסטה כמו שסבתא הכינה, ליד השיש, עם קצת קמח על הבגדים.' },
+  { sourceId: 'guitar', name: 'מאיה', initial: 'מ', color: '#d9ddd6', caption: 'בחרתי את השיר הראשון שלי. אני כבר יכולה לנגן שני אקורדים ממנו.' },
+  { sourceId: 'sail', name: 'אורי', initial: 'א', color: '#ece0dc', caption: 'בכל פעם שאני עובר ליד המרינה אני מבטיח לעצמי לצאת יום אחד למפרץ.' },
 ];
 
 const sharedStarter = [

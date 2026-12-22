@@ -166,7 +166,7 @@ function renderFeed() {
           const dream = catalog.find(item => item.id === entry.sourceId);
           if (!dream) return '';
           const initial = entry.initial || [...entry.name][0];
-          const color = /^#[\da-f]{3,8}$/i.test(entry.color || '') ? entry.color : '#f0dfd6';
+          const color = /^#[\da-f]{3,8}$/i.test(entry.color || '') ? entry.color : '#e9e2d6';
           return `<article class="sv-card sv-feed-card">
             <div class="sv-card-photo">${photo(dream.image, dream.position, index < 3)}</div>
             <div class="sv-feed-content">
@@ -186,7 +186,7 @@ function renderFeed() {
     </section>`;
 }
 
-const avatarColors = ['#f3d9c9', '#e9d6ef', '#d5e6dc', '#f5e1a9', '#d6e3f2', '#f2d2dc'];
+const avatarColors = ['#dfd4c2', '#c5cac3', '#efcbbf', '#e3c6be', '#d2c4ab', '#b5bcb3'];
 
 function avatarColor(id = '') {
   let sum = 0;
