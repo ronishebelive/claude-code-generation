@@ -1,0 +1,11 @@
+{
+  "name": "yom-echad",
+  "version": "1.0.0",
+  "private": true,
+  "description": "יום אחד: לוח החלומות שלי",
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "build": "node scripts/build.mjs"
+  }
+}
